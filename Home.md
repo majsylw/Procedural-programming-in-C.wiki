@@ -6,4 +6,4 @@
 * [Algorytmy sortowania](https://github.com/majsylw/Procedural-programming-in-C/wiki/3.-Algorytmy-sortowania)
 * [Struktury](https://github.com/majsylw/Procedural-programming-in-C/wiki/4.-Struktury)
 * [Operacje na plikach](https://github.com/majsylw/Procedural-programming-in-C/wiki/5.-Operacje-na-plikach)
-* [Debbuger](https://github.com/majsylw/Procedural-programming-in-C/wiki/6.-Debbuger)
+* [Debugger](https://github.com/majsylw/Procedural-programming-in-C/wiki/6.-Debugger)
