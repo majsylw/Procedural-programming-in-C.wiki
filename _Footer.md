@@ -1,6 +1,6 @@
 ## Przykłady zadań wraz z rozwiązaniami
 
-### Powtórzenie wiadomości ze Wstępu do programowania
+### Powtórzenie wiadomości ze [Wstępu do programowania](https://github.com/majsylw/Introduction-to-programming-in-C)
 [Laboratorium 1](https://github.com/majsylw/Procedural-programming-in-C/tree/master/lab%2001)<br>
 ### Funkcje
 [Laboratorium 2](https://github.com/majsylw/Procedural-programming-in-C/tree/master/lab%2002)<br>
