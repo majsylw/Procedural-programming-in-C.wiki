@@ -21,4 +21,3 @@
 
 ### Zadania ogólne - kolokwium końcowe
 [Laboratorium 14](https://github.com/majsylw/Procedural-programming-in-C/tree/master/lab%2014)<br>
-[Laboratorium 15](https://github.com/majsylw/Procedural-programming-in-C/tree/master/lab%2015)<br>
